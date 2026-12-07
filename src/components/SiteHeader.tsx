@@ -48,7 +48,7 @@ export function SiteHeader() {
               className="hidden items-center gap-2 font-semibold xl:flex"
               aria-label={`Call ${site.contact.secondaryContact.name}`}
             >
-              <PhoneIcon /> {site.contact.secondaryContact.name}: {site.contact.secondaryContact.phone}
+              <PhoneIcon /> {site.contact.secondaryContact.name} : {site.contact.secondaryContact.phone}
             </a>
           )}
           <Link

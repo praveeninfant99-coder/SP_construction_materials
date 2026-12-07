@@ -93,10 +93,10 @@ export function EnquiryForm() {
             <div className="mt-10 flex flex-wrap gap-3">
               {site.contact.secondaryContact && (
                 <a
-                  href={`tel:${site.contact.secondaryContact.phone.replace(/\s/g, '')}`}
+                  href={`tel:${site.contact.phone.replace(/\s/g, '')}`}
                   className="action"
                 >
-                  <PhoneIcon /> Call {site.contact.secondaryContact.name}
+                  <PhoneIcon /> Call {site.contact.name}
                 </a>
               )}
               {site.contact.whatsapp && (

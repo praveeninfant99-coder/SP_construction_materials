@@ -10,7 +10,7 @@ export const site = {
    * country code (e.g. +91 98765 43210) so the call link works on mobiles.
    */
   contact: {
-    name: 'SagayaRaj',
+    name: 'Sagayaraj',
     phone: '+91 95007 99683',
     secondaryContact: {
       name: 'Palani',
