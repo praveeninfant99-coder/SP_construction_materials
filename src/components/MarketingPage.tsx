@@ -108,7 +108,7 @@ function Hero() {
             Column boxes, earth beams, centering sheets, jackies and spans for
             the pour. Welding, cutting, drilling, breaking, tiling and polishing
             machines for everything after it. Hire by the day, week or month
-            from SP Construction Materials.
+            from ST Construction Materials.
           </p>
           <div
             className="rise flex flex-wrap gap-4"
@@ -147,7 +147,7 @@ function Hero() {
             src={cdnImage('/img/hero.jpg', 1200)}
             srcSet={`${cdnImage('/img/hero.jpg', 760)} 760w, ${cdnImage('/img/hero.jpg', 1200)} 1200w, ${cdnImage('/img/hero.jpg', 1600)} 1600w`}
             sizes="(min-width: 1024px) 48vw, 100vw"
-            alt="SP Construction Materials rental yard with stacked centering sheets, column boxes and prop jacks"
+            alt="ST Construction Materials rental yard with stacked centering sheets, column boxes and prop jacks"
             fetchPriority="high"
             className="relative aspect-[4/5] w-full object-cover [clip-path:polygon(0_0,100%_0,100%_88%,86%_100%,0_100%)] sm:aspect-[5/4] lg:aspect-[4/5]"
           />

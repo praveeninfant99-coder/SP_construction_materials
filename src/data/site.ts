@@ -1,9 +1,9 @@
 export const site = {
-  name: 'SP Construction Materials',
+  name: 'ST Construction Materials',
   shortName: 'SP',
   tagline: 'Formwork & machines on rent',
   description:
-    'SP Construction Materials rents column boxes, earth beams, centering sheets, jackies and spans, plus welding, cutting, drilling, breaking, tile cutting, vibrator, ladder, tree cutting and tile polishing machines.',
+    'ST Construction Materials rents column boxes, earth beams, centering sheets, jackies and spans, plus welding, cutting, drilling, breaking, tile cutting, vibrator, ladder, tree cutting and tile polishing machines.',
   /**
    * Contact details shown in the header, enquiry section and footer.
    * Leave a value empty to hide it. Phone numbers should include the
@@ -15,11 +15,13 @@ export const site = {
     secondaryContact: {
       name: 'Palani',
       phone: '+91 82482 34739',
+      whatsapp: '+9182482 34739',
+
     },
     whatsapp: '+919500799683',
     email: '',
-    address: 'Kallal Mail Road, Near By Pattavar Kovil, Managiri',
-    hours: 'Mon – Sat, 8:00 am – 7:00 pm',
+    address: 'Kallal Main Road, Near By Pattavar Kovil, Managiri',
+    hours: 'Mon – Sun, 6:00 am – 8:00 pm',
   },
 }
 

@@ -15,7 +15,7 @@ export function SiteHeader() {
         <Link to="/" className="flex items-center gap-3" aria-label={site.name}>
           <LogoMark className="h-10 w-10 shrink-0" />
           <span className="leading-none">
-            <span className="display block text-2xl">SP Construction</span>
+            <span className="display block text-2xl">ST Construction</span>
             <span className="mono block text-steel">Materials · Rentals</span>
           </span>
         </Link>
@@ -39,7 +39,7 @@ export function SiteHeader() {
               href={`tel:${site.contact.phone.replace(/\s/g, '')}`}
               className="hidden items-center gap-2 font-semibold md:flex"
             >
-              <PhoneIcon /> {site.contact.name}:{site.contact.phone}
+              <PhoneIcon /> {site.contact.name} : {site.contact.phone}
             </a>
           )}
           {site.contact.secondaryContact && (

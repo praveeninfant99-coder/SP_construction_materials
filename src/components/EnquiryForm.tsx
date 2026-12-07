@@ -111,7 +111,7 @@ export function EnquiryForm() {
           )}
           {(site.contact.secondaryContact.phone) && (
             <div className="mt-10 flex flex-wrap gap-3">
-              {site.contact.secondaryContact && (
+              {site.contact.secondaryContact.whatsapp && (
                 <a
                   href={`tel:${site.contact.secondaryContact.phone.replace(/\s/g, '')}`}
                   className="action"
@@ -119,9 +119,9 @@ export function EnquiryForm() {
                   <PhoneIcon /> Call {site.contact.secondaryContact.name}
                 </a>
               )}
-              {site.contact.whatsapp && (
+              {site.contact.secondaryContact.whatsapp && (
                 <a
-                  href={`https://wa.me/${site.contact.whatsapp.replace(/\D/g, '')}`}
+                  href={`https://wa.me/${site.contact.secondaryContact.whatsapp.replace(/\D/g, '')}`}
                   className="inline-flex items-center gap-2 border-2 border-concrete-3 px-5 py-3 font-semibold hover:border-signal hover:text-signal"
                 >
                   WhatsApp us
