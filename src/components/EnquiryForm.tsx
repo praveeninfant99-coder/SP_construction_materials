@@ -109,6 +109,26 @@ export function EnquiryForm() {
               )}
             </div>
           )}
+          {(site.contact.secondaryContact.phone) && (
+            <div className="mt-10 flex flex-wrap gap-3">
+              {site.contact.secondaryContact && (
+                <a
+                  href={`tel:${site.contact.secondaryContact.phone.replace(/\s/g, '')}`}
+                  className="action"
+                >
+                  <PhoneIcon /> Call {site.contact.secondaryContact.name}
+                </a>
+              )}
+              {site.contact.whatsapp && (
+                <a
+                  href={`https://wa.me/${site.contact.whatsapp.replace(/\D/g, '')}`}
+                  className="inline-flex items-center gap-2 border-2 border-concrete-3 px-5 py-3 font-semibold hover:border-signal hover:text-signal"
+                >
+                  WhatsApp us
+                </a>
+              )}
+            </div>
+          )}
         </div>
 
         {submission.status === 'success' ? (
