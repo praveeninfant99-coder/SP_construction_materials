@@ -21,7 +21,7 @@ export function SiteFooter() {
           <dl className="mt-6 space-y-2 text-sm">
             {phone && (
               <div>
-                <dt className="mono inline text-steel">Phone </dt>
+                <dt className="mono inline text-steel">Sagayaraj </dt>
                 <dd className="inline">
                   <a href={`tel:${phone.replace(/\s/g, '')}`}>{phone}</a>
                 </dd>
