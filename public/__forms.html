@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Rental enquiry registration</title>
+  </head>
+  <body>
+    <form
+      name="rental-enquiry"
+      method="POST"
+      data-netlify="true"
+      netlify-honeypot="bot-field"
+      hidden
+    >
+      <input type="hidden" name="form-name" value="rental-enquiry" />
+      <input name="name" />
+      <input type="hidden" name="subject" />
+      <textarea name="items"></textarea>
+      <input name="phone" type="tel" />
+      <input name="email" type="email" />
+      <input name="site-location" />
+      <input name="start-date" type="date" />
+      <select name="duration">
+        <option>About 1 week</option>
+      </select>
+      <textarea name="message"></textarea>
+      <input name="bot-field" />
+    </form>
+  </body>
+</html>

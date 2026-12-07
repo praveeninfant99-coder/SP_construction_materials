@@ -1,0 +1,147 @@
+@import 'tailwindcss' source('../');
+
+@theme {
+  --color-concrete: #ece8e0;
+  --color-concrete-2: #e0dace;
+  --color-concrete-3: #cfc8ba;
+  --color-ink: #1d1c1a;
+  --color-ink-2: #34322e;
+  --color-steel: #67635b;
+  --color-signal: #e8a62a;
+  --color-signal-deep: #c98a14;
+
+  --font-display: 'Big Shoulders Display', 'Arial Narrow', sans-serif;
+  --font-sans: 'Archivo', ui-sans-serif, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--color-concrete);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Fixed grain overlay for a concrete-like surface. */
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  pointer-events: none;
+  opacity: 0.07;
+  mix-blend-mode: multiply;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+::selection {
+  background: var(--color-signal);
+  color: var(--color-ink);
+}
+
+.display {
+  font-family: var(--font-display);
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: -0.01em;
+  line-height: 0.88;
+}
+
+@utility mono {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.hazard {
+  background-image: repeating-linear-gradient(
+    -45deg,
+    var(--color-signal) 0 14px,
+    var(--color-ink) 14px 28px
+  );
+}
+
+.blueprint {
+  background-image:
+    linear-gradient(rgb(29 28 26 / 0.07) 1px, transparent 1px),
+    linear-gradient(90deg, rgb(29 28 26 / 0.07) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+.form-label {
+  @apply mono block mb-2 text-concrete-3;
+}
+
+.form-input {
+  @apply w-full border-0 border-b-2 border-ink-2 bg-ink-2/60 px-4 py-3 text-concrete placeholder:text-steel transition-colors focus:border-signal focus:bg-ink-2 focus-visible:outline-none;
+}
+
+.form-input[aria-invalid='true'] {
+  @apply border-red-400;
+}
+
+.action {
+  @apply inline-flex items-center gap-3 bg-signal px-6 py-3.5 font-semibold text-ink transition-transform duration-150 hover:-translate-y-0.5 hover:bg-signal-deep active:translate-y-0 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-signal disabled:cursor-wait disabled:opacity-70;
+}
+
+.action-ghost {
+  @apply inline-flex items-center gap-2 border-2 border-ink px-5 py-3 font-semibold transition-colors hover:bg-ink hover:text-concrete focus-visible:outline-2 focus-visible:outline-offset-4;
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.rise {
+  animation: rise 0.8s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+
+@keyframes ticker {
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.ticker {
+  animation: ticker 38s linear infinite;
+}
+
+@keyframes pop {
+  0% {
+    transform: scale(1);
+  }
+  40% {
+    transform: scale(1.35);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+.pop {
+  animation: pop 0.35s ease-out;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .rise,
+  .ticker,
+  .pop {
+    animation: none;
+  }
+}
