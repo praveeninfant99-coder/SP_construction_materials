@@ -39,7 +39,7 @@ export function SiteHeader() {
               href={`tel:${site.contact.phone.replace(/\s/g, '')}`}
               className="hidden items-center gap-2 font-semibold md:flex"
             >
-              <PhoneIcon /> {site.contact.name}:{site.contact.phone}
+              <PhoneIcon /> {site.contact.name} :{site.contact.phone}
             </a>
           )}
           {site.contact.secondaryContact && (

@@ -1,3 +1,4 @@
+
 export type CategoryId = 'formwork' | 'machines'
 
 export interface Category {
@@ -266,7 +267,10 @@ const products: Array<Product> = [
     description:
       'Concrete needle vibrators for dense, honeycomb-free columns, beams and slabs. Petrol and electric options are available so you can work with or without site power.',
     uses: ['Slab and beam casting', 'Columns and footings', 'Retaining walls'],
-    notes: ['Petrol and electric models', 'Book early for slab-casting days'],
+    notes: [
+      'Petrol and electric models',
+      'Book early for slab-casting days',
+    ],
   },
   {
     slug: 'ladder',
@@ -337,7 +341,10 @@ export function productsIn(category: CategoryId) {
   return products.filter((product) => product.category === category)
 }
 
-/** Netlify Image CDN URL for a local image, resized and converted to WebP. */
-export function cdnImage(src: string, width: number) {
-  return `/.netlify/images?url=${encodeURIComponent(src)}&w=${width}&fm=webp&q=72`
+/**
+ * Returns direct public image URLs for Cloudflare Pages.
+ * Images should be stored inside the public/img folder.
+ */
+export function cdnImage(src: string, _width: number) {
+  return src
 }
